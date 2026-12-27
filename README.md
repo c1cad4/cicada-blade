@@ -1,13 +1,20 @@
-# CICADA — Blade & Tools
+# CICADA · Ножи и инструменты Приморья
 
-[Коллекция 2027](https://c1cad4.github.io/cicada-blade/)　 /　 [Каталог](https://c1cad4.github.io/cicada-blade/#all)　 /　 [Серия S](https://c1cad4.github.io/cicada-blade/#zeus-s)
+[Коллекция 2027](https://c1cad4.github.io/cicada-blade/)　 /　 [18 ножей](https://c1cad4.github.io/cicada-blade/#knives)　 /　 [Каталог PDF](m6/CICADA-2027.pdf)
 
-![Побережье Приморья](coast.png)
+[![Пластун · CICADA, коллекция 2027](m6/cover.jpg)](https://c1cad4.github.io/cicada-blade/#1)
 
-**[Зевс](https://c1cad4.github.io/cicada-blade/#zeus)** · AUS-10 Stonewash и пять вариантов микарты.
+Сравните [Пластун, Ларгу и Зевс S](https://c1cad4.github.io/cicada-blade/#compare?pick=1.0,4.3,52.3s) в одном масштабе. Откройте карточку, чтобы рассмотреть клеймо, выбрать отделку и поделиться своим вариантом.
 
-В серии **S** представлены Зевс, Амгу, Терней и Мышь Туман. В карточках можно выбрать тип кромки и сравнить модели.
+[Инструменты](https://c1cad4.github.io/cicada-blade/#c5) · [Пасека](https://c1cad4.github.io/cicada-blade/#apiary) · [Линейки](https://c1cad4.github.io/cicada-blade/#c7) · [Материалы](https://c1cad4.github.io/cicada-blade/#materials)
 
-[Походные](https://c1cad4.github.io/cicada-blade/#c1) · [Складные](https://c1cad4.github.io/cicada-blade/#c4) · [Инструменты](https://c1cad4.github.io/cicada-blade/#c5) · [Пасека](https://c1cad4.github.io/cicada-blade/#apiary)
+Это проекты мастерской CICADA в Пластуне. Визуализации показывают предполагаемую отделку. Размеры предварительные.
 
-Концепты мастерской CICADA. Характеристики предварительные.
+## Как устроен каталог
+
+Сайт работает на GitHub Pages без сборки и внешних зависимостей. Для локального просмотра откройте `index.html`. Избранное и настройки сохраняются в браузере.
+
+- `m6/profiles.js` хранит силуэты и проектные размеры.
+- `m6/studio.js` отрисовывает материалы, крепёж и маркировку.
+- `m6/collection.js` и `m6/collection.css` отвечают за страницы и навигацию.
+- Шрифты [Manrope](m6/manrope-LICENSE.txt) и [Oswald](m6/oswald-LICENSE.txt) поставляются с лицензиями.
